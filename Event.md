@@ -25,9 +25,9 @@ The event is the main part of this data ingestion API. This element is where the
   
   **\* = Required field**
   
-  - companyId * (text): Certificate CN
+  - companyId * (text): certificate CN
   
-  - actionId * (text): Unique event identifier
+  - actionId * (text): unique event identifier
   
   - dgtId (text)
   
