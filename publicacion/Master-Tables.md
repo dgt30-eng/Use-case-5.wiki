@@ -8,7 +8,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Returns list of elements (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -25,7 +25,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Returns list of elements (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -46,7 +46,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Returns list of elements (id, name)
   
-  ```
+  ```json
   [
       {
           "id": 1,
@@ -69,7 +69,7 @@ These endpoints return information about the types of data that can make up the 
 
 - Returns list of elements (id, name, changedTimestamp)
   
-  ```
+  ```json
   [
       {
           "id": 1,

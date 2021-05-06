@@ -6,7 +6,7 @@ The event is the main part of this data ingestion API. This element is where the
 
 - Body:
   
-  ```
+  ```json
   {
       "companyId": "v2client.acme.com",
       "actionId": "CLI_235",
@@ -48,3 +48,15 @@ The event is the main part of this data ingestion API. This element is where the
   - informationQualityId * (integer number): identifier of the type of information quality. Possible values in / informationQualities
   
   - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+  
+  #### Requirements
+  
+  In order to maintain the quality of the messages, the following requirements will apply to the content of the messages:
+  
+  - The geographical position must be contained in the Spanish territory
+  
+  - A maximum message sending frequency is established of one message every 10 seconds
+  
+  - The position provided by the GPS must not have an error greater than 5 meters
+  
+  - A maximum age of 30 seconds with respect to UTC time is required for all types of vehicles
