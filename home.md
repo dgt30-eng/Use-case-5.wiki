@@ -1,5 +1,9 @@
 **Use Case 5** is dedicated to information related to special vehicles (dynamic events).
 
+The objective of this use case is to collect and publish information in real time on the location of special transports that have previously been authorized by DGT.
+
+The aim is to send the x, y coordinates to the platform by the special vehicle to allow it to be detected by other vehicles beyond the direct line of sight.
+
 All requests made to the API must be sent to the following URL (URL base):
 
 > https://use-case-5-dev.cmobility30.es:8443
