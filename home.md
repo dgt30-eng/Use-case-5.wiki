@@ -40,4 +40,4 @@ See more information and a connection example [here](https://gitlab.cmobility30.
 
 #### Information available:
 
-The information that is being published in the development environment is a simulation with non-real information that changes throughout the day. So that the consumer interface can be tested.
+The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.
