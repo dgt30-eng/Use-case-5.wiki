@@ -26,7 +26,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconId * (text): unique beacon identifier (for example, the MAC)
   
-  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
+  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
   
   - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
@@ -34,7 +34,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - eventTypeId * (integer number): identifier of the event type. Possible values in / eventTypes
+  - eventTypeId * (integer number): identifier of the event type. Possible values in / eventTypes. 1 = Start, 2 = End
   
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
