@@ -55,15 +55,15 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - beaconTypeId (integer number): beacon type identifier. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
 
-- timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
+- timestamp (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
 
-- lon * (decimal number): longitude in WGS 84 coordinate system where the event was generated
+- lon (decimal number): longitude in WGS 84 coordinate system where the event was generated
 
-- lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
+- lat (decimal number): latitude in WGS 84 coordinate system where the event was generated
 
-- eventTypeId * (integer number): identifier of the event type. 1 = Start, 2 = End
+- eventTypeId (integer number): identifier of the event type. 1 = Start, 2 = End
 
-- speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+- speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
 - provinceId (integer number): identifier of the province where the event is generated according to the [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
 
