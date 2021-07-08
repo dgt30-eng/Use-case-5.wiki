@@ -4,9 +4,19 @@ The objective of this use case is to collect and publish information in real tim
 
 The aim is to send the x, y coordinates to the platform by the special vehicle to allow it to be detected by other vehicles beyond the direct line of sight.
 
-All requests made to the API must be sent to the following URL (URL base):
+The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
 
-> https://use-case-5-dev.cmobility30.es:8443
+Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
+
+Below are the URLs with which each functionality is accessed:
+
+| Mode         | URL                                        | Description                                                                             |
+| ------------ | ------------------------------------------ | --------------------------------------------------------------------------------------- |
+| Publication  | https://use-case-5-dev.cmobility30.es:8443 | Current endpoint of the development environment that will be **disabled** as of July 26 |
+| Publication  | https://pre.cmobility30.es/use-case-5      | Client integration environment endpoint for publishing                                  |
+| Subscription | mqtt://mqtt.pre.cmobility30.es:8883        | Integration environment endpoint for subscription                                       |
+
+The two functionalities are described below.
 
 ## Publication
 
