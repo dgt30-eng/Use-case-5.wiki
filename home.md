@@ -49,6 +49,8 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 ```json
 ​​​​​​​​{
+"actionId": "CLI_235",
+"beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
 "beaconTypeId": 1,
 "timestamp": "2021-06-02T13:34:56.747Z",
 "lon": -4.304818,
