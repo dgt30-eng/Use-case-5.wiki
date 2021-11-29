@@ -39,13 +39,9 @@ These endpoints return information about the types of data that can make up the 
   
   ```json
   [
-      {
-          "id": 1,
-          "name": "Start"
-      },
-      {
-          "id": 2,
-          "name": "End"
-      } 
+      {
+          "id": 1,
+          "name": "Vehiculo grandes dimensiones"
+      }
   ]
   ```
