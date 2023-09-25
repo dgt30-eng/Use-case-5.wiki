@@ -68,7 +68,7 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - beaconId (text): unique identifier of the beacon (for example, the MAC)
 
-- beaconTypeId (integer number): beacon type identifier. 1 = Start, 2 = End, 3 = Intermediate, 4 = Perimeter
+- beaconTypeId (integer number): beacon type identifier. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
 
 - timestamp (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
 
@@ -76,7 +76,7 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - lat (decimal number): latitude in WGS 84 coordinate system where the event was generated
 
-- eventTypeId (integer number): identifier of the event type. 1 = Start, 2 = End
+- eventTypeId (integer number): identifier of the event type. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation
 
 - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
