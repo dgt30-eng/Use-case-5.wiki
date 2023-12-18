@@ -50,7 +50,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - The position provided by the GPS must not have an error greater than 5 meters
   
-  - A maximum age of 30 seconds with respect to UTC time is required for all types of vehicles
+  - A maximum age of 15 seconds with respect to UTC time is required for all types of vehicles
   
   - The order and quantity of the messages are set out below:
     1. Events of type **Activation**, a single message (optional).
