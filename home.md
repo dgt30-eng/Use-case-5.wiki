@@ -35,11 +35,11 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](publicacion/Event)
 
-~~## Subscription~~
+## ~~Subscription~~
 
 ~~This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:~~
 
-**~~MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.~~
+**~~MQTT (MQ Telemetry Transport)~~** ~~is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.~~
 
 ~~The protocol supports a single messaging pattern, the **Publish-Subscribe** pattern: each message is published on a topic that must be subscribed to in order to receive the information.~~
 
