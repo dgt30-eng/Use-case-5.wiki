@@ -4,7 +4,7 @@ The objective of this use case is to collect and publish information in real tim
 
 The aim is to send the x, y coordinates to the platform by the special vehicle to allow it to be detected by other vehicles beyond the direct line of sight.
 
-The platform has two different functionalities for the **publication (sending)~~** and for the **subscription (reception)**~~ of information. The first is through a REST API and the second through a real-time MQTT service.
+The platform has two different functionalities for the **publication (sending)** ~~and for the **subscription (reception)~~** of information. The first is through a REST API and the second through a real-time MQTT service.
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
