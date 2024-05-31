@@ -25,7 +25,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - General details for making a request:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general)
+> [General · (cmobility30.es)](https://github.com/dgt30-eng/General/wiki)
 
 - The details of the master tables and data that can compose the event:
 
