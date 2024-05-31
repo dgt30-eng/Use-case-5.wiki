@@ -29,11 +29,11 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - The details of the master tables and data that can compose the event:
 
-> [Master Tables](publicacion/Master-Tables)
+> [Master Tables](https://github.com/dgt30-eng/Use-case-5/wiki/Master-Tables)
 
 - The structure of the event can be seen here:
 
-> [Event](publicacion/Event)
+> [Event](https://github.com/dgt30-eng/Use-case-5/wiki/Event)
 
 ## ~~Subscription~~
 
