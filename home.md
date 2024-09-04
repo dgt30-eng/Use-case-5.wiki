@@ -4,18 +4,16 @@ The objective of this use case is to collect and publish information in real tim
 
 The aim is to send the x, y coordinates to the platform by the special vehicle to allow it to be detected by other vehicles beyond the direct line of sight.
 
-The platform has two different functionalities for the **publication (sending)** ~~and for the **subscription (reception)**~~ of information. The first is through a REST API ~~and the second through a real-time MQTT service~~.
+The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
-
-**Everything related to MQTT is temporarily disabled.**
 
 Below are the URLs with which each functionality is accessed:
 
 | Mode         | URL                                   | Description                                            |
 | ------------ | ------------------------------------- | ------------------------------------------------------ |
 | Publication  | https://pre.cmobility30.es/use-case-5 | Client integration environment endpoint for publishing |
-| ~~Subscription~~ | ~~mqtt://mqtt.pre.cmobility30.es:8883~~   | ~~Integration environment endpoint for subscription~~      |
+| Subscription | mqtt://preproduction.cmobility30.es:8883 | Integration environment endpoint for subscription |
 
 The two functionalities are described below.
 
@@ -35,62 +33,42 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](https://github.com/dgt30-eng/Use-case-5/wiki/Event)
 
-## ~~Subscription~~
+## Subscription
 
-~~This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:~~
+This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:
 
-**~~MQTT (MQ Telemetry Transport)~~** ~~is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.~~
+**MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.
 
-~~The protocol supports a single messaging pattern, the **Publish-Subscribe** pattern: each message is published on a topic that must be subscribed to in order to receive the information.~~
+The protocol supports a single messaging pattern, the **Publish-Subscribe** pattern: each message is published on a topic that must be subscribed to in order to receive the information.
 
-~~Subscription to the service of this use case must be through the topic:~~
+Subscription to the service of this use case must be through the topic:
 
-> ~~usecase5/events~~
+> out_usecase5_v2
 
-~~In the topic, the events are published in JSON format. Here you can see an example:~~
+In the topic, the events are published in JSON format. Here you can see an example:
 
 ```json
-​​​​​​​​{
-"actionId": "CLI_235",
-"beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
-"beaconTypeId": 1,
-"timestamp": "2021-06-02T13:34:56.747Z",
-"lon": -4.304818,
-"lat": 41.312456,
-"eventTypeId": 1,
-"speed": 85,
-"provinceId": 40,
-"road": "A-601",
-"pk": 64.73,
-"direction": "UP"
-}​​​​​​​​
+{
+    "actionId": "14e1a280f261053b41aefd3197a100a96a551fad28e51e43a1266ff1e62fb488",
+    "timestamp": "2024-09-03T07:26:02Z",
+    "lon": -4.304818,
+    "lat": 41.312456,
+    "eventTypeId": 2
+}
 ```
 
-- ~~actionId (text): unique identifier of the event~~
+- actionId (text): unique identifier of the event
 
-- ~~beaconId (text): unique identifier of the beacon (for example, the MAC)~~
+- timestamp (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
 
-- ~~beaconTypeId (integer number): beacon type identifier. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique~~
+- lon (decimal number): longitude in WGS 84 coordinate system where the event was generated
 
-- ~~timestamp (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC~~
+- lat (decimal number): latitude in WGS 84 coordinate system where the event was generated
 
-- ~~lon (decimal number): longitude in WGS 84 coordinate system where the event was generated~~
+- eventTypeId (integer number): identifier of the event type. 1 = Activation, 2 = Actived, 3 = Deactivation
 
-- ~~lat (decimal number): latitude in WGS 84 coordinate system where the event was generated~~
 
-- ~~eventTypeId (integer number): identifier of the event type. 1 = Activation, 2 = Actived, 3 = Deactivation, 4 = Forced deactivation~~
-
-- ~~speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event~~
-
-- ~~provinceId (integer number): identifier of the province where the event is generated according to the [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)~~
-
-- ~~road (integer number): official name of the road where the event is generated~~
-
-- ~~pk (integer number): kilometer point where the event is generated~~
-
-- ~~direction (String): direction of the road where the event is generated. UP = Upward direction, DOWN = Downward direction, UNKNOWN = Unknown~~
-
-~~See more information and a connection example~~ [~~here~~](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT)~~.~~
+See more information and a connection example [here](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
 ## Errors
 
