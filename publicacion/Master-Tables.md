@@ -45,3 +45,24 @@ These endpoints return information about the types of data that can make up the 
       }
   ]
   ```
+
+#### Device Types
+
+- Method: GET
+
+- URL: {baseUrl}/masterTables/v1/**deviceTypes**
+
+- Returns list of elements (id, name)
+  
+  ```json
+  [
+      {
+          "id": 1,
+          "name": "V2"
+      },
+      {
+          "id": 2,
+          "name": "Aspa-Flecha"
+      }
+  ]
+  ```
