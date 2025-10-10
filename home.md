@@ -1,8 +1,8 @@
 **Use Case 5** is dedicated to information related to special vehicles (dynamic events).
 
-The objective of this use case is to collect and publish information in real time on the location of special transports that have previously been authorized by DGT.
+The objective of this use case is to collect and publish information in real time on the location of special transports and blade-arrow devices that have previously been authorized by DGT.
 
-The aim is to send the x, y coordinates to the platform by the special vehicle to allow it to be detected by other vehicles beyond the direct line of sight.
+The aim is to send the x, y coordinates to the platform by the special vehicle and the blade-arrow to allow it to be detected by other vehicles beyond the direct line of sight.
 
 The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
 
@@ -41,9 +41,11 @@ This use case also has a subscription service (reception) to the data for the co
 
 The protocol supports a single messaging pattern, the **Publish-Subscribe** pattern: each message is published on a topic that must be subscribed to in order to receive the information.
 
-Subscription to the service of this use case must be through the topic:
+Subscription to the service of this use case must be through the topics:
 
-> out_usecase5_v2
+> out_usecase5_v2 (special transports)
+
+> out_usecase5_aspaFlecha (blade-arrow devices)
 
 In the topic, the events are published in JSON format. Here you can see an example:
 
