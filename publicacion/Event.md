@@ -11,6 +11,7 @@ The event is the main part of this data ingestion API. This element is where the
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
+      "deviceTypeId": 1,
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lon": -3.45368,
       "lat": 40.36586,
@@ -27,6 +28,8 @@ The event is the main part of this data ingestion API. This element is where the
   - beaconId * (text): unique beacon identifier (for example, the MAC)
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
+
+  - deviceTypeId * (integer number): device type identifier. Possible values in / deviceTypes. 1 = V2, 2 = Aspa-Flecha
   
   - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
   
