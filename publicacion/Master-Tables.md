@@ -41,7 +41,15 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Vehiculo grandes dimensiones"
+          "name": "Activation"
+      },
+      {
+          "id": 2,
+          "name": "Actived"
+      },
+      {
+          "id": 3,
+          "name": "Deactivation"
       }
   ]
   ```
