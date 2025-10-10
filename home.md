@@ -1,4 +1,4 @@
-**Use Case 5** is dedicated to information related to special vehicles (dynamic events).
+**Use Case 5** is dedicated to information related to special vehicles (dynamic events) and blade-arrow devices.
 
 The objective of this use case is to collect and publish information in real time on the location of special transports and blade-arrow devices that have previously been authorized by DGT.
 
